@@ -6,7 +6,9 @@ plugins {
 
 android {
   namespace = "org.skyphusion.vivijure"
-  compileSdk = 37
+  compileSdk {
+    version = release(37) { minorApiLevel = 1 }
+  }
 
   defaultConfig {
     applicationId = "org.skyphusion.vivijure"
@@ -41,7 +43,7 @@ kotlin {
 dependencies {
   implementation(project(":vivijure-kit"))
 
-  val composeBom = platform("androidx.compose:compose-bom:2026.09.00")
+  val composeBom = platform("androidx.compose:compose-bom:2026.11.01")
   implementation(composeBom)
   implementation("androidx.compose.ui:ui")
   implementation("androidx.compose.ui:ui-tooling-preview")
