@@ -6,7 +6,9 @@ plugins {
 
 android {
   namespace = "org.skyphusion.vivijure"
-  compileSdk = 37
+  compileSdk {
+    version = release(37) { minorApiLevel = 1 }
+  }
 
   defaultConfig {
     applicationId = "org.skyphusion.vivijure"
