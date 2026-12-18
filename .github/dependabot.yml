@@ -18,3 +18,9 @@ updates:
     open-pull-requests-limit: 5
     commit-message:
       prefix: deps
+    # CodeQL (2.27.7 measured 2026-12-18) refuses Kotlin 2.5.0: "Kotlin version 2.5.0 is too
+    # recent. CodeQL currently supports versions below 2.4.30". Autobuild then fails and the
+    # java-kotlin analysis never uploads. Remove this ignore when CodeQL supports Kotlin 2.5.
+    ignore:
+      - dependency-name: "org.jetbrains.kotlin*"
+        versions: [">= 2.5.0"]
