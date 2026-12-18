@@ -51,3 +51,7 @@ Do not use an em dash (U+2014). Do not use an en dash (U+2013). Use a comma, a s
 State the limit next to the capability. Do not turn a measured result into a promise.
 
 Do not invent an API shape. Read the host contract.
+
+## Merging
+
+The required checks include `codeql-gate / gate`, which reads the CodeQL analysis of the exact commit being merged (the pull request merge commit, or the merge queue group commit).
