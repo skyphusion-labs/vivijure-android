@@ -24,3 +24,12 @@ updates:
     ignore:
       - dependency-name: "org.jetbrains.kotlin*"
         versions: [">= 2.5.0"]
+      # Gradle Kotlin DSL plugin declarations use these short dependency names.
+      - dependency-name: "android"
+        versions: [">= 2.5.0"]
+      - dependency-name: "jvm"
+        versions: [">= 2.5.0"]
+      - dependency-name: "plugin.compose"
+        versions: [">= 2.5.0"]
+      - dependency-name: "plugin.serialization"
+        versions: [">= 2.5.0"]
